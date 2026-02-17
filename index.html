@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Orientation après la 3e – Questionnaire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🎓</div>
+        <div>
+          <div class="title">Orientation après la 3e</div>
+          <div class="subtitle">Questionnaire d’aide au choix : voie générale, technologique ou professionnelle</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="btn-reset" class="btn ghost" type="button" title="Recommencer">↻</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="screen-start" class="card">
+      <h1>Avant de commencer</h1>
+      <p>
+        Réponds spontanément. Il n’y a pas de « bonne » réponse : l’objectif est de repérer la voie qui te correspond
+        le mieux <strong>aujourd’hui</strong>.
+      </p>
+      <ul class="bullets">
+        <li>Durée : ~5 minutes</li>
+        <li>Réponses possibles : <strong>Oui</strong>, <strong>Je ne sais pas</strong>, <strong>Non</strong></li>
+        <li>À la fin, tu obtiens un profil + une recommandation</li>
+      </ul>
+      <div class="row">
+        <label class="switch">
+          <input id="consent" type="checkbox" />
+          <span>Je comprends que ce questionnaire est une aide, pas une décision à ma place.</span>
+        </label>
+      </div>
+      <div class="actions">
+        <button id="btn-start" class="btn primary" type="button" disabled>Commencer</button>
+      </div>
+      <p class="fineprint">
+        Données : enregistrées uniquement dans ton navigateur (localStorage). Aucune connexion serveur.
+      </p>
+    </section>
+
+    <section id="screen-quiz" class="card hidden" aria-live="polite">
+      <div class="progress">
+        <div class="progress__bar"><div id="progressFill" class="progress__fill"></div></div>
+        <div class="progress__meta">
+          <span id="progressText">Question 1</span>
+          <span id="sectionText" class="muted"></span>
+        </div>
+      </div>
+
+      <div class="question">
+        <div id="questionText" class="question__text"></div>
+        <div class="answers" role="group" aria-label="Réponses">
+          <button class="btn answer" data-answer="oui" type="button">Oui</button>
+          <button class="btn answer" data-answer="je_ne_sais_pas" type="button">Je ne sais pas</button>
+          <button class="btn answer" data-answer="non" type="button">Non</button>
+        </div>
+      </div>
+
+      <div class="nav">
+        <button id="btn-prev" class="btn ghost" type="button">← Précédent</button>
+        <button id="btn-next" class="btn ghost" type="button">Suivant →</button>
+        <button id="btn-finish" class="btn primary hidden" type="button">Voir mes résultats</button>
+      </div>
+      <div class="fineprint muted">
+        Astuce : si tu hésites, choisis « Je ne sais pas ».
+      </div>
+    </section>
+
+    <section id="screen-results" class="card hidden">
+      <h2>Ton résultat</h2>
+      <div id="resultBadge" class="badge"></div>
+
+      <div class="bars">
+        <div class="bar">
+          <div class="bar__label">Voie générale</div>
+          <div class="bar__track"><div id="barG" class="bar__fill"></div></div>
+          <div id="pctG" class="bar__pct"></div>
+        </div>
+        <div class="bar">
+          <div class="bar__label">Voie technologique</div>
+          <div class="bar__track"><div id="barT" class="bar__fill"></div></div>
+          <div id="pctT" class="bar__pct"></div>
+        </div>
+        <div class="bar">
+          <div class="bar__label">Voie professionnelle</div>
+          <div class="bar__track"><div id="barP" class="bar__fill"></div></div>
+          <div id="pctP" class="bar__pct"></div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>Pourquoi ce résultat ?</h3>
+          <p id="whyText" class="muted"></p>
+          <details>
+            <summary>Voir mon score détaillé</summary>
+            <pre id="scoreDebug" class="code"></pre>
+          </details>
+        </div>
+        <div class="panel">
+          <h3>Pistes pour la suite</h3>
+          <ul id="nextSteps" class="bullets"></ul>
+        </div>
+      </div>
+
+      <hr />
+
+      <h3>Repères (rappel)</h3>
+      <div id="syntheseTable" class="table-wrap"></div>
+
+      <div class="actions">
+        <button id="btn-review" class="btn ghost" type="button">Revoir mes réponses</button>
+        <button id="btn-export" class="btn primary" type="button">Exporter en PDF (impression)</button>
+      </div>
+      <p class="fineprint muted">
+        Conseil : partage ce résultat avec un adulte (famille, professeur principal, PsyEN) pour en discuter.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container muted">
+      Fait pour des élèves de 3e • Version locale (hébergeable sur GitHub Pages)
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

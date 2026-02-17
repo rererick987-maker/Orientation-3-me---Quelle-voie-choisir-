@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "title": "Mon orientation après la 3e",
+    "version": "1.0",
+    "scoring": {
+      "answers": [
+        "oui",
+        "je_ne_sais_pas",
+        "non"
+      ],
+      "oui": "Ajoute les points de la proposition",
+      "je_ne_sais_pas": "Ajoute 50% des points (arrondi au dixième)",
+      "non": "Ajoute 0 point"
+    },
+    "max_totals": {
+      "generale": 38.0,
+      "technologique": 37.0,
+      "professionnelle": 38.0
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "je suis capable de fournir un effort régulier et soutenu.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 2,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "j'ai besoin d'être encadré(e) pour travailler.",
+      "points_yes": {
+        "generale": 1.0,
+        "technologique": 2.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 3,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "j'ai envie d'être autonome et de m'organiser comme je le veux.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 4,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "je prends facilement les cours en note.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 5,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "Je préfère travailler en équipe",
+      "points_yes": {
+        "generale": 1.0,
+        "technologique": 3.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 6,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "j'ai envie d'une formation où on est moins assis(e)",
+      "points_yes": {
+        "generale": 1.0,
+        "technologique": 2.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 7,
+      "section": "1) Par rapport à ma manière de travailler,",
+      "text": "ça ne me dérange pas decontinuer à avoir des cours en salle de classe comme au collège.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 8,
+      "section": "2) Concernant mon niveau scolaire et mes résultats ,",
+      "text": "j'ai des résultats au dessus de 11 dans la majorité des matières.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 9,
+      "section": "2) Concernant mon niveau scolaire et mes résultats ,",
+      "text": "je pense avoir une bonne culture générale.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 10,
+      "section": "2) Concernant mon niveau scolaire et mes résultats ,",
+      "text": "je suis fort(e) en travaux pratiques (manipuler des objets, des outils ou  faire des mises en situation-théâtre).",
+      "points_yes": {
+        "generale": 0.0,
+        "technologique": 2.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 11,
+      "section": "2) Concernant mon niveau scolaire et mes résultats ,",
+      "text": "je suis fort(e) en théorie (analyser des textes, des images et argumenter).",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 12,
+      "section": "3) J'aimerais aussi",
+      "text": "pouvoir choisir ma voie progressivement, étape par étape.",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 13,
+      "section": "3) J'aimerais aussi",
+      "text": "étudier dans une classe à petit effectif ( moins de 20 élèves)",
+      "points_yes": {
+        "generale": 1.0,
+        "technologique": 1.0,
+        "professionnelle": 2.0
+      }
+    },
+    {
+      "id": 14,
+      "section": "3) J'aimerais aussi",
+      "text": "faire mes études en apprentissage (alternance entre l'école et une entreprise).",
+      "points_yes": {
+        "generale": 0.0,
+        "technologique": 0.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 15,
+      "section": "4) Dans mes études, j'aimerais",
+      "text": "faire beaucoup de stages en entreprise.",
+      "points_yes": {
+        "generale": 1.0,
+        "technologique": 1.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 16,
+      "section": "4) Dans mes études, j'aimerais",
+      "text": "approfondir une ou plusieurs matière(s) générale(s).",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 0.0
+      }
+    },
+    {
+      "id": 17,
+      "section": "4) Dans mes études, j'aimerais",
+      "text": "me spécialiser dans un domaine professionnel",
+      "points_yes": {
+        "generale": 0.0,
+        "technologique": 2.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 18,
+      "section": "5) Après ma classe de 3ème,",
+      "text": "j'envisage des études longues (8 ans ou plus).",
+      "points_yes": {
+        "generale": 3.0,
+        "technologique": 2.0,
+        "professionnelle": 0.0
+      }
+    },
+    {
+      "id": 19,
+      "section": "5) Après ma classe de 3ème,",
+      "text": "je suis prêt(e) à faire 5 ou 6 ans d'études.",
+      "points_yes": {
+        "generale": 2.0,
+        "technologique": 3.0,
+        "professionnelle": 1.0
+      }
+    },
+    {
+      "id": 20,
+      "section": "5) Après ma classe de 3ème,",
+      "text": "je m'engage à faire 3 à 4 ans d'études.",
+      "points_yes": {
+        "generale": 1.0,
+        "technologique": 1.0,
+        "professionnelle": 3.0
+      }
+    },
+    {
+      "id": 21,
+      "section": "5) Après ma classe de 3ème,",
+      "text": "je souhaite  commencer à travailler le plus tôt possible.",
+      "points_yes": {
+        "generale": 0.0,
+        "technologique": 0.0,
+        "professionnelle": 3.0
+      }
+    }
+  ],
+  "synthese": [
+    {
+      "label": "Début de parcours",
+      "generale": "2nde GT",
+      "technologique": "",
+      "professionnelle": "2nde pro",
+      "cap": "CAP 1"
+    },
+    {
+      "label": "Parcours",
+      "generale": "13 spécialités",
+      "technologique": "8 séries ",
+      "professionnelle": "14 familles professionnelles\n4 familles pro agricoles\nAutres bac pro sans familles",
+      "cap": "Plus de 200 spécialités"
+    },
+    {
+      "label": "Nombres d'années pour terminer la formation",
+      "generale": "3",
+      "technologique": "3",
+      "professionnelle": "3",
+      "cap": "2"
+    },
+    {
+      "label": "Lieu",
+      "generale": "Lycée générale et technologique\nLycée polyvalent",
+      "technologique": "Lycée générale et technologique\nLycée polyvalent",
+      "professionnelle": "Lycée professionnelle (UFA)\nCentre de Formation d'apprenti\nMaison Familiale et Rurale\nLycée polyvalent",
+      "cap": "Lycée professionnelle (UFA)\nCentre de Formation d'apprenti\nMaison Familiale et Rurale\nLycée polyvalent"
+    },
+    {
+      "label": "Coût",
+      "generale": "Gratuit dans le public,\nvariable dans le privé.",
+      "technologique": "Gratuit dans le public,\nvariable dans le privé.",
+      "professionnelle": "Gratuit dans le public,\nvariable dans le privé.",
+      "cap": "Gratuit dans le public,\nvariable dans le privé."
+    },
+    {
+      "label": "Conditions d'accès",
+      "generale": "Affelnet:\n- avis du conseil de classe\n(notes et comportements de travail)",
+      "technologique": "Affelnet:\n- avis du conseil de classe\n(notes et comportements de travail)",
+      "professionnelle": "Affelnet:\n- avis du conseil de classe\n(notes et comportements de travail)",
+      "cap": "Affelnet:\n- avis du conseil de classe\n(notes et comportements de travail)"
+    },
+    {
+      "label": "Elèves prioritaires",
+      "generale": "3ème générale",
+      "technologique": "3ème générale",
+      "professionnelle": "3ème Prépa-Métiers\n3ème générale",
+      "cap": "3ème EGPA\n3ème Prépa-Métiers"
+    },
+    {
+      "label": "Programme",
+      "generale": "",
+      "technologique": "",
+      "professionnelle": "",
+      "cap": ""
+    },
+    {
+      "label": "Compétences principales",
+      "generale": "- chercher ou rechercher\n- analyser\n- argumenter                                                                                                                                                                                                                          - synthétiser\n- rédiger",
+      "technologique": "- examner attentivement un objet\n- plainifier \n- partager des tâches\n- attendre un objectif commun",
+      "professionnelle": "- adopter une attitude professionnelle\n- travailler avec ses mains\n- rentrer dans la vie active\n- apprécier un savoir-faire particulier",
+      "cap": "- adopter une attitude professionnelle\n- travailler avec ses mains\n- rentrer dans la vie active\n- apprécier un savoir-faire particulier"
+    },
+    {
+      "label": "Effectifs",
+      "generale": "30",
+      "technologique": "30",
+      "professionnelle": "15 à 20",
+      "cap": "moins de 15"
+    },
+    {
+      "label": "Apprentissage",
+      "generale": "NON",
+      "technologique": "NON",
+      "professionnelle": "OUI",
+      "cap": "OUI"
+    },
+    {
+      "label": "Stages",
+      "generale": "Possibles",
+      "technologique": "Possibles",
+      "professionnelle": "Obligatoires\n22 semaines sur les 3 années",
+      "cap": "Obligatoires\n12 à 14 semaines sur les 2 années"
+    },
+    {
+      "label": "Validation du diplôme",
+      "generale": "Contrôle continu et examen\nDiplôme national",
+      "technologique": "Contrôle continu et examen\nDiplôme national",
+      "professionnelle": "Contrôle continu et examen\nDiplôme national",
+      "cap": "Contrôle continu et examen\nDiplôme national"
+    },
+    {
+      "label": "Objectifs",
+      "generale": "Favoriser la réussite des bacheliers dans l’enseignement supérieur, qui est l’objectif premier de la voie générale.",
+      "technologique": "Préparer les bacheliers à poursuivre en enseignement supérieur, essentiellement vers un BUT (ex-DUT), BTS, licences professionnelles et au-delà.",
+      "professionnelle": "Préparer les bacheliers à intégrer le marché du travail \nou à poursuivre les études",
+      "cap": "Préparer les bacheliers à intégrer le marché du travail \nou à poursuivre les études"
+    },
+    {
+      "label": "Poursuite d'études",
+      "generale": "Etudes supérieures longues\n5 ans et +",
+      "technologique": "Etudes supérieures courtes\n3 ans ",
+      "professionnelle": "",
+      "cap": ""
+    }
+  ]
+}
